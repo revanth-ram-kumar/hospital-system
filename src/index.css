@@ -418,3 +418,64 @@ button:hover {
         width: 80%;
     }
 }
+
+
+
+/*doctors */
+
+.search-input {
+    display: block;
+    width: 350px;
+    padding: 12px 15px;
+    margin: 20px auto;
+    border: 2px solid #2878d0;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    background: white;
+}
+
+.search-input:focus {
+    border-color: #16a085;
+    box-shadow: 0 0 8px rgba(22, 160, 133, 0.2);
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+
+.doctor-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #e8eef7;
+    border-radius: 15px;
+}
+
+.doctor-card {
+    width: 300px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.doctor-card:hover {
+    transform: translateY(-5px);
+}
+
+.doctor-card h2 {
+    color: #2878d0;
+    text-align: left;
+}
+
+.doctor-card h3 {
+    margin: 10px 0;
+    color: #555;
+}
