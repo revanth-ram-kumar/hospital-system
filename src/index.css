@@ -1,0 +1,420 @@
+
+/*Doctors jsx page styling*/
+/* Main page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fa;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Form styling */
+form {
+    background-color: white;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+form input {
+    width: 95%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+form button:hover {
+    background-color: #0056b3;
+}
+
+/* Search box */
+center input {
+    padding: 12px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+/* Headings */
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+h2 {
+    color: #007bff;
+}
+
+h3 {
+    color: #555;
+}
+
+/* Doctor cards */
+#card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+#card > div {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+#card > div:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* View Doctor link */
+#card a {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+#card a:hover {
+    background-color: #218838;
+}
+
+
+/*Navbar styling*/
+
+/* Navbar */
+nav {
+    background-color: #007bff;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    border-radius: 8px;
+}
+
+/* Navbar links */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffeb3b;
+}
+
+/* Logout and Login button */
+nav button {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background-color: #b02a37;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    nav a {
+        font-size: 15px;
+    }
+}
+
+
+/* Home page styling */
+
+/* Home page */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fa;
+}
+
+/* Main heading */
+h1 {
+    text-align: center;
+    color: #007bff;
+    margin-top: 60px;
+    font-size: 35px;
+}
+
+/* Welcome message */
+h2 {
+    text-align: center;
+    color: #444;
+    margin-top: 25px;
+}
+
+/* Buttons container */
+div {
+    text-align: center;
+}
+
+/* Home buttons */
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    margin: 20px 10px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    background-color: #0056b3;
+    transform: scale(1.05);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 25px;
+        margin-top: 40px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    button {
+        padding: 12px 18px;
+        margin: 10px 5px;
+    }
+}
+
+
+/*SINGLE DOCTOR PAGE STYLING*/
+
+/* Single Doctor Page */
+.single-doctor-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 70vh;
+}
+
+/* Heading */
+.single-doctor-container h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Doctor Details Card */
+.doctor-info {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+/* Doctor Information */
+.doctor-info p {
+    font-size: 18px;
+    color: #444;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.doctor-info p strong {
+    color: #007bff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .doctor-info {
+        width: 75%;
+        padding: 20px;
+    }
+
+    .doctor-info p {
+        font-size: 16px;
+    }
+}
+
+
+/* Single Patient Page Styling */
+
+/* Single Patient Page */
+.single-patient-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 70vh;
+}
+
+/* Heading */
+.single-patient-container h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Patient Details Card */
+.patient-info {
+    background-color: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+/* Patient Information */
+.patient-info p {
+    font-size: 18px;
+    color: #444;
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.patient-info strong {
+    color: #007bff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .patient-info {
+        width: 75%;
+        padding: 20px;
+    }
+
+    .patient-info p {
+        font-size: 16px;
+    }
+}
+
+
+/* Patients Page Styling */
+
+/* Patients Page */
+.patients-container {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Search Box */
+.patient-search {
+    width: 300px;
+    padding: 12px;
+    margin: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+}
+
+.patient-search:focus {
+    border-color: #007bff;
+}
+
+/* Headings */
+.patients-container h1 {
+    color: #007bff;
+    text-align: center;
+}
+
+/* Patient Cards */
+#patient-card {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+#patient-card > div {
+    background-color: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+#patient-card > div:hover {
+    transform: translateY(-5px);
+}
+
+/* Patient Details */
+#patient-card h2 {
+    color: #007bff;
+    font-size: 20px;
+}
+
+#patient-card h3,
+#patient-card h5 {
+    color: #555;
+    font-size: 16px;
+}
+
+/* View Patient Link */
+#patient-card a {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+#patient-card a:hover {
+    background-color: #218838;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .patient-search {
+        width: 80%;
+    }
+
+    #patient-card > div {
+        width: 80%;
+    }
+}
