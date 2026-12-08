@@ -1,12 +1,14 @@
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect,useContext } from 'react';
 import { Link } from 'react-router-dom';
 import axios from 'axios';
 import './index.css';
+import {HelloContext} from './App'
 
 function Patients() {
     const [patients, setPatients] = useState([]);
     const [searchTerm, setSearchTerm] = useState('');
+    const details = useContext(HelloContext);
 
     async function getData() {
         try {
@@ -31,7 +33,12 @@ function Patients() {
 
     return (
         <div className="patients-container">
-
+            <div>
+                <h1>Hostipal Management System</h1>
+                <p>Hospital Name: {details.name}</p>
+                <p>CEO: {details.CEO}</p>
+                <p>Co-Founder: {details.Cofounder}</p>
+           </div>
             <input
                 className="patient-search"
                 type="text"

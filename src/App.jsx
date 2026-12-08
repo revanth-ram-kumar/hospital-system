@@ -10,11 +10,19 @@ import SinglePatient from './SinglePatient'
 import SingleDoctor from './SingleDoctor'
 import ProtectedRoute from './ProtectededRoute'
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import React,{createContext} from 'react'
+
+export const HelloContext = createContext()
 
 function App() {
+  const HospitalInfo={
+    name:"APT Hospital",
+    CEO:"Dr. John Doe",
+    Cofounder:"Dr. Jane Smith",
+  };
 
   return(
-    <>
+    <HelloContext.Provider value={HospitalInfo}>
     <BrowserRouter>
       <Navbar/>
       <Routes>
@@ -35,7 +43,7 @@ function App() {
         <Route path='*' element={<NotFound/>}/>
       </Routes>
     </BrowserRouter>
-    </>
+    </HelloContext.Provider>
   )
 }
 

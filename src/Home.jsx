@@ -1,9 +1,22 @@
-import React from 'react';
+import React,{useContext} from 'react';
 import { Link } from 'react-router-dom';
-
+import {HelloContext} from './App'
 import './index.css';
 
-function Home() {
+function Home(){
+    const details=useContext(HelloContext)
+    return(
+        <div>
+            <h1>Hostipal Management System</h1>
+            <p>Hospital Name: {details.name}</p>
+            <p>CEO: {details.CEO}</p>
+            <p>Co-Founder: {details.Cofounder}</p>
+        </div>
+    )
+}
+
+
+/*function Home() {
     const user = localStorage.getItem("hmsuser");
 
     return (
@@ -34,6 +47,7 @@ function Home() {
             </div>
         </>
     );
-}
+}*/
+
 
 export default Home;
